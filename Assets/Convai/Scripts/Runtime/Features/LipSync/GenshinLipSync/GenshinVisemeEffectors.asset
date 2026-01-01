@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60d464fb2d5c4b959eb83e0010e7b3a8, type: 3}
+  m_Name: GenshinVisemeEffectors
+  m_EditorClassIdentifier: 
+  sil: []
+  pp:
+  - index: 19
+    effectPercentage: 0.8
+  - index: 16
+    effectPercentage: 0.2
+  ff:
+  - index: 19
+    effectPercentage: 1
+  - index: 17
+    effectPercentage: 0.3
+  th:
+  - index: 20
+    effectPercentage: 0.8
+  - index: 2
+    effectPercentage: 0.3
+  dd:
+  - index: 20
+    effectPercentage: 0.6
+  - index: 0
+    effectPercentage: 0.4
+  kk:
+  - index: 7
+    effectPercentage: 0.7
+  - index: 20
+    effectPercentage: 0.3
+  ch:
+  - index: 5
+    effectPercentage: 0.7
+  - index: 11
+    effectPercentage: 0.3
+  - index: 0
+    effectPercentage: 0.2
+  ss:
+  - index: 7
+    effectPercentage: 0.8
+  - index: 19
+    effectPercentage: 0.4
+  nn:
+  - index: 7
+    effectPercentage: 1
+  rr:
+  - index: 18
+    effectPercentage: 0.6
+  - index: 2
+    effectPercentage: 0.4
+  - index: 20
+    effectPercentage: 0.2
+  aa:
+  - index: 0
+    effectPercentage: 1
+  - index: 10
+    effectPercentage: 0.4
+  - index: 18
+    effectPercentage: 0.3
+  e:
+  - index: 3
+    effectPercentage: 1
+  - index: 18
+    effectPercentage: 0.3
+  ih:
+  - index: 1
+    effectPercentage: 1
+  - index: 8
+    effectPercentage: 0.5
+  - index: 9
+    effectPercentage: 0.3
+  - index: 19
+    effectPercentage: 0.2
+  oh:
+  - index: 4
+    effectPercentage: 1
+  - index: 18
+    effectPercentage: 0.3
+  ou:
+  - index: 2
+    effectPercentage: 1
+  - index: 19
+    effectPercentage: 0.5
+  - index: 16
+    effectPercentage: 0.2
